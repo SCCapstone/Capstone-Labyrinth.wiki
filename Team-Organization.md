@@ -7,12 +7,12 @@ Minimum Check Frequency: at least once a day
 
 Group Roles (loosely):
 
-Kurt Walker: Editor
+    Kurt Walker: Editor
 
-Caila Buckhaults: Optimist/Pessimist/Analyst
+    Caila Buckhaults: Optimist/Pessimist/Analyst
 
-Noah Wartzack: Repo Master
+    Noah Wartzack: Repo Master
 
-Carson Stabell: Tester
+    Carson Stabell: Tester
 
-Samuel Dunny: Manager
+    Samuel Dunny: Manager
