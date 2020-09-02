@@ -1,5 +1,4 @@
-Weekly Meetings: Wednesdays, 5:00 pm
-                 possibly Fridays, 5:00 pm depending on workload
+Weekly Meetings: Wednesdays and possibly Fridays, 5:00 pm
 
 Communication Method: Discord, Groupme
 
