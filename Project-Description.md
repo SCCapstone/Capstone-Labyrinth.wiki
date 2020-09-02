@@ -1,5 +1,5 @@
 Capstone Labyrinth:
 
-The goal for this project is to create a web-based battle-royal type game, wherein a player traverses a maze filled with other players, as well as NPCs, with the goal of making it to the center the last one standing.
+The goal for this project is to create a web-based battle-royal type game, wherein a player traverses a maze filled with other players, as well as NPCs, with the goal of making it to the center the last one standing. The player will be able to pick up and use items along the way in battle against other players, while NPCs force all players to the center.
 
 (Disclaimer: many of these details are viable for change)
