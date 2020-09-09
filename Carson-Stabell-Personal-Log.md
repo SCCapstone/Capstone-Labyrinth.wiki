@@ -1,1 +1,2 @@
-This is the Personal Log
+* September 9th:
+* * Created Personal Log
