@@ -1,16 +1,16 @@
 <img src=https://i.pinimg.com/originals/8d/70/ba/8d70bad67589c9d64295a25d1a57715b.jpg>
 
-Real Name: Jeffery Thomson
+Real Name: Sarah York
 
-Age: 23
+Age: 18
 
-Occupation: Professional gamer / YouTuber / Twitch Streamer
+Occupation: Student: Nursing Major
 
-Biography: Jeffery was always a talented gamer, growing up on Halo and Call of Duty. When he was in high school he joined his school's compeditive CoD team and carried them to victory. At the age of 17, he started streaming and making videos in his spare time, which quickly racked up millions of views. He joined the FaZe clan after graduating high school, opting to game full time and rely on YouTube/Twitch money to get by. He is currently in a good place with sponsors, but he is always looking for the next big game to get into and become the best at.
+Biography: Sarah York was always the smartest girl around. Top of most of her classes throughout high school, she got accepted into college easily. She likes to hang out with friends and stays away from drugs and alchohol. She enjoys playing video games in her off time, although only casually. If she dedicated herself to games she may be able to go pro, but her priorities are on school and she doesn't let any games distract her from that.
 
-Wants/Needs: A game with a compeditive aspect. If not inherently competitive, Jeffery is looking for a game with enough mechanical depth to make cool montages of.
+Wants/Needs: A quick, casual game that she can hop in and out of when she has the time. Likes games that are fast paced and not taken seriously, like Fall Guys and early on in Fortnite.
 
-Frustrations: Games that are too luck based. If he can't flex his superior skills while streaming a game he doesn't want to play it.
+Frustrations: Doesn't like games that take too long to play, and games that take too long to learn. 
 
 
-Image source: Famous League of Legends player Faker (https://www.invenglobal.com/articles/8649/skt-faker-the-most-important-virtue-of-a-teammate-would-be-flexibility-a-stubborn-player-can-ruin-the-team-atmosphere)
+Image source: Kelly Fenchak on Pinterest (https://www.pinterest.com/pin/517562182151003963/)
