@@ -13,3 +13,4 @@ Wants/Needs: A game with a compeditive aspect. If not inherently competitive, Je
 Frustrations: Games that are too luck based. If he can't flex his superior skills while streaming a game he doesn't want to play it.
 
 
+Image source: Faker
