@@ -13,4 +13,4 @@ Wants/Needs: A game with a compeditive aspect. If not inherently competitive, Je
 Frustrations: Games that are too luck based. If he can't flex his superior skills while streaming a game he doesn't want to play it.
 
 
-Image source: Faker
+Image source: Famous League of Legends player Faker (https://www.invenglobal.com/articles/8649/skt-faker-the-most-important-virtue-of-a-teammate-would-be-flexibility-a-stubborn-player-can-ruin-the-team-atmosphere)
