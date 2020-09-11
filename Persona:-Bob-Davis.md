@@ -11,3 +11,6 @@ Biography: Bob Davis grew up in a firmly conservative Christian household, and h
 Wants/Needs: Bob wants to play this game in order to relate to his kids. He wants a game with easy to understand mechanics and controls, and doesn't care too much about winning as long as he and his sons are having fun.
 
 Frustrations: Bob doesn't want a game with too much clutter on the screen. He doesn't want to keep track of thirty different stats and meters and bars. 
+
+
+Image source: Cherdleys on YouTube (https://www.youtube.com/channel/UCPHeAtHSXnymNh8b_Kkj2rw)
