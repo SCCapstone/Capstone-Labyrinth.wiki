@@ -3,7 +3,7 @@ Add a “User Stories” wiki page with at least 9 user stories covering the mos
 1. As Bob Davis, I want a good Tutorial, so that I can easily learn to play.
 2. As Bob Davis, I want to be able to choose to play with other players in a party, so that I can play with my sons.
 3. As Sarah York, I want to be able to hop into and drop out of games easily, so that I don't have to commit too much time
-4. 
+4. As Sarah York, I want a character design that doesn't take too much customization before a round of the game begins. 
 5.
 6.
 7.
