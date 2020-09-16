@@ -3,7 +3,7 @@ Add a “User Stories” wiki page with at least 9 user stories covering the mos
 1.
 2.
 3.
-4. edit
+4. 
 5.
 6.
 7.
