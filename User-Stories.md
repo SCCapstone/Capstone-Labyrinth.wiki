@@ -8,4 +8,4 @@ Add a “User Stories” wiki page with at least 9 user stories covering the mos
 6.
 7.
 8.
-9.
+9. As Faze Sp0nge, I want to be able to choose the difficulty level of the game, so that I maximize my skills and practice time to become the best gamer I can be.
