@@ -6,6 +6,6 @@ Add a “User Stories” wiki page with at least 9 user stories covering the mos
 4. As Sarah York, I want a character design that doesn't take too much customization before a round of the game begins. 
 5.
 6.
-7.
+7. As FaZe Sp0nge, I want a fast paced game that keeps my viewers interested.
 8. As FaZe Sp0nge, I want an enjoyable immersive experience, so that I can mix work with pleasure.
 9. As FaZe Sp0nge, I want to be able to choose the difficulty level of the game, so that I maximize my skills and practice time to become the best gamer I can be.
