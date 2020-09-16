@@ -2,7 +2,7 @@ user stories:
 Add a “User Stories” wiki page with at least 9 user stories covering the most common use cases for your app. They should all be of the form: As <the name of one of your personas> I want a <feature> so that I can <satisfy a need>.
 1. As Bob Davis, I want a good Tutorial, so that I can easily learn to play.
 2. As Bob Davis, I want to be able to choose to play with other players in a party, so that I can play with my sons.
-3.
+3. As Sarah York, I want to be able to hop into and drop out of games easily, so that I don't have to commit too much time
 4. 
 5.
 6.
