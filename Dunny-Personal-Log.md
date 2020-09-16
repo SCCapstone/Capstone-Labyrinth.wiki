@@ -1,4 +1,4 @@
-**September 16th**
+**September 16th, 2020**
 
 Research game engines, name Unreal and Unity, as well as GameMaker
 
