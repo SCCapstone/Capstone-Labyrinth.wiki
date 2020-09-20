@@ -7,7 +7,7 @@ Researched SFML library
 
 **September 16th, 2020**
 
-Research game engines, name Unreal and Unity, as well as GameMaker
+Researched game engines, namely Unreal and Unity, as well as GameMaker
 
 
 **September 8th, 2020**
