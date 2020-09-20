@@ -1,4 +1,5 @@
 **September 20th, 2020**
+
 Started working on designs for Design milestone
 Researched SFML library
 
