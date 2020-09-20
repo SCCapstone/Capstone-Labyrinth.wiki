@@ -1,3 +1,8 @@
+**September 20th, 2020**
+Started working on designs for Design milestone
+Researched SFML library
+
+
 **September 16th, 2020**
 
 Research game engines, name Unreal and Unity, as well as GameMaker
