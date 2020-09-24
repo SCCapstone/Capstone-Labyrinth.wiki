@@ -9,7 +9,13 @@ Settings Menu: Master Volume, Music, Sound Effects, Blood, Back
 Waiting Room: miniaturized maze, radar, items menu
 
 Game Screen: ill-lit maze, mini-map with compass arrow, items menu, pixelated characters (including Minotaur)
+<img src=https://user-images.githubusercontent.com/66217173/94210511-f0692f80-fe9c-11ea-841b-85806327cca8.png>
 
 Victory Screen: back to home
+<img src=https://user-images.githubusercontent.com/66217173/94210509-efd09900-fe9c-11ea-917b-368c3fb82a28.png>
 
 Defeat Screen: spectate, back to home
+<img src=https://user-images.githubusercontent.com/66217173/94210510-efd09900-fe9c-11ea-9ab5-95a940ee6cf8.png>
+
+Spectator Screen: see current player's screen, choose other players to spectate
+<img src=https://user-images.githubusercontent.com/66217173/94210513-f0692f80-fe9c-11ea-8656-1f4d3c1f27d7.png>
