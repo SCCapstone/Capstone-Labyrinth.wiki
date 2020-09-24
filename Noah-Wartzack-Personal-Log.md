@@ -4,7 +4,7 @@ September 6-9:
 -Team meeting Wednesday Sept 9 4:30 via discord
 -Discussed engines, phasor.io was mentioned by Caila
 
-September 9-14:
+September 14:
 
 -ticked off some milestones on team meeting that occurred sept 9
 -Kurt began and completed the personas
@@ -12,3 +12,10 @@ September 9-14:
 -Completed personal log
 -prepared and researched game engines for tomorrows team meeting
 -creating mock up drafts for next team meeting to discuss 
+
+September 24:
+-Group meeting at 6pm Thursday sept 24 via discord
+-discussed game engines, looks like UnReal is the favorite at the moment 
+-UnReal is a c++ game engine developed by Epic Games
+-unveiled concept sketches of game interface/gameplay
+-design milestone work is underway!
