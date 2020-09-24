@@ -1,6 +1,9 @@
 Designs
 
+IMPORTANT NOTE: the background image is not our creation, it is from a game called pixel dungeon. We used it because it fit the theme that we are going for for this app, and the art of our game will (when we get there) look distinct and different.
+
 Homepage: Title, Play, Settings, Quit
+The homepage will have a blurry/visually muted video of a sample game playing in the background
 <img src=https://user-images.githubusercontent.com/66217173/94210514-f0692f80-fe9c-11ea-9497-e8fb8ddc3dbd.png>
 
 Settings Menu: Master Volume, Music, Sound Effects, Blood, Back
