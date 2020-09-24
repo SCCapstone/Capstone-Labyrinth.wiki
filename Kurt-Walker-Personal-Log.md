@@ -6,3 +6,6 @@ After going over the next milestone as a group, I volunteered to complete the Pe
 
 September 24, 2020:
 Created some mock-up screens for various UI elements and posted them to an issues tab. 
+
+September 24, 2020:
+Met to discuss UI designs. Updated screens and uploaded them to the design wiki.
