@@ -1,4 +1,4 @@
-** 1. User can interface with the home page **
+**1. User can interface with the home page**
 
    1.1 User can choose settings
 
@@ -12,7 +12,7 @@
 
    1.3 User can choose map size (might be implemented later)
 
-** 2. User can join matches **
+**2. User can join matches**
 
    2.1 User can join wait room
 
@@ -42,6 +42,6 @@
 
       2.4.1 User can win/lose match
 
-** 3. User can reload back to home page **
+**3. User can reload back to home page**
 
    3.1 User can restart process from step 1.
