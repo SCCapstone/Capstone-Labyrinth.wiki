@@ -1,6 +1,6 @@
 **1. User can interface with the home page**
 
-      *1.1 User can choose settings*
+      _1.1 User can choose settings_
 
          1.1.1 User can choose sound on/off
 
