@@ -1,3 +1,8 @@
+**October 2nd, 2020**
+
+Created Requirements wiki, created PoC issues
+
+
 **September 30th, 2020**
 
 Downloaded Unreal Engine, started working on Research milestone
