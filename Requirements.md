@@ -28,15 +28,21 @@
 
            2.2.2 User can view items they possess in items tab
 
-      2.3 User can battle other players/NPCs
+      2.3 User can pick-up/drop weapons, armor, and special items found in the maze
 
-           2.3.1 User can kill/be defeated by other players based on weapon/armor combo
+      2.4 User can battle other players/NPCs
 
-           2.3.2 User can defeat NPC characters (gets progressively harder through match)
+           2.4.1 User can kill/be defeated by other players based on weapon/armor combo
 
-           2.3.3 NPCs will herd players to the center
+                2.4.1.1 User can pick up items killed players drop/ will drop items if they are killed
 
-           2.3.4 User can opt to watch rest of match if user is killed
+           2.4.2 User can defeat NPC characters (gets progressively harder through match)
+
+                2.4.2.1 User can pick up items NPCs may drop
+
+           2.4.3 NPCs will herd players to the center
+
+           2.4.4 User can opt to watch rest of match if user is killed
 
       2.4 User can navigate to center of map, 2v2 battle the final player
 
