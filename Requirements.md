@@ -1,6 +1,6 @@
 **1. User can interface with the home page**
 
-      1.1 User can choose settings (https://github.com/SCCapstone/Capstone-Labyrinth/issues/13)
+      1.1 User can choose settings (SETTINGS pic)(https://github.com/SCCapstone/Capstone-Labyrinth/issues/13#issue-708305268)
 
            1.1.1 User can choose sound on/off
 
