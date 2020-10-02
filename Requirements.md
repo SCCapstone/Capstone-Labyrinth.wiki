@@ -1,6 +1,6 @@
-**1. User can interface with the home page**
+**1. User can interface with the home page** (TITLE image) (https://github.com/SCCapstone/Capstone-Labyrinth/issues/13#issuecomment-698640542)
 
-      1.1 User can choose settings (SETTINGS pic)(https://github.com/SCCapstone/Capstone-Labyrinth/issues/13#issue-708305268)
+      1.1 User can choose settings (SETTINGS image)(https://github.com/SCCapstone/Capstone-Labyrinth/issues/13#issuecomment-698640542)
 
            1.1.1 User can choose sound on/off
 
@@ -12,7 +12,7 @@
 
       1.3 User can choose map size (might be implemented later)
 
-**2. User can join matches**
+**2. User can join matches** (GAMEPLAY image) (https://github.com/SCCapstone/Capstone-Labyrinth/issues/13#issuecomment-698640542)
 
       2.1 User can join wait room*
 
@@ -32,7 +32,7 @@
 
       2.4 User can battle other players/NPCs
 
-           2.4.1 User can kill/be defeated by other players based on weapon/armor combo
+           2.4.1 User can kill/be defeated by other players based on weapon/armor combo (DEFEAT image) (https://github.com/SCCapstone/Capstone-Labyrinth/issues/13#issuecomment-698640542)
 
                 2.4.1.1 User can pick up items killed players drop/ will drop items if they are killed
 
@@ -42,12 +42,12 @@
 
            2.4.3 NPCs will herd players to the center
 
-           2.4.4 User can opt to watch rest of match if user is killed
+           2.4.4 User can opt to watch rest of match if user is killed (SPECTATING image) (https://github.com/SCCapstone/Capstone-Labyrinth/issues/13#issuecomment-698640542)
 
       2.4 User can navigate to center of map, 2v2 battle the final player
 
-           2.4.1 User can win/lose match
+           2.4.1 User can win/lose match (VICTORY/DEFEAT images) (https://github.com/SCCapstone/Capstone-Labyrinth/issues/13#issuecomment-698640542)
 
-**3. User can reload back to home page**
+**3. User can reload back to home page** (TITLE image) (https://github.com/SCCapstone/Capstone-Labyrinth/issues/13#issuecomment-698640542)
 
       3.1 User can restart process from step 1.
