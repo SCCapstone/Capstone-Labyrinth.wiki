@@ -1,6 +1,6 @@
 **1. User can interface with the home page**
 
-      1.1 User can choose settings
+      1.1 User can choose settings (https://user-images.githubusercontent.com/66217173/94172126-1ae8c780-fe60-11ea-9bbf-1543a1918b42.png)
 
            1.1.1 User can choose sound on/off
 
