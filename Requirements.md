@@ -2,11 +2,11 @@
 
       _1.1 User can choose settings_
 
-         1.1.1 User can choose sound on/off
+            1.1.1 User can choose sound on/off
 
-         1.1.2 User can choose map theme (dark/light)
+            1.1.2 User can choose map theme (dark/light)
 
-         1.1.3 User can choose blood on/off
+            1.1.3 User can choose blood on/off
 
       *1.2 User can choose character theme*
 
