@@ -2,6 +2,8 @@
 
 Fixed GitHub merge issues in Research milestone, committed work thus far
 
+https://github.com/SCCapstone/m3-SamDunny
+
 
 **October 2nd, 2020**
 
