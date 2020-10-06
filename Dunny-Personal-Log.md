@@ -1,4 +1,4 @@
-** October 5th, 2020 **
+**October 5th, 2020**
 
 Fixed GitHub merge issues in Research milestone, committed work thus far
 
