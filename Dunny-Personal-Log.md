@@ -1,3 +1,8 @@
+** October 5th, 2020 **
+
+Fixed GitHub merge issues in Research milestone, committed work thus far
+
+
 **October 2nd, 2020**
 
 Created Requirements wiki, created PoC issues
