@@ -10,3 +10,6 @@
 **September 24th**
  Individual designs of Game Pages
  
+**October 7th**
+ Began deeper research into Unreal, have encountered some issues with designing a discretely 2d game
+ Could potentially be better for an isometric style should we want to go that route
