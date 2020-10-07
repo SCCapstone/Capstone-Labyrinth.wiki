@@ -13,6 +13,11 @@ September 14:
 -prepared and researched game engines for tomorrows team meeting
 -creating mock up drafts for next team meeting to discuss 
 
+October 4:
+-Discussed finalization of engine 
+-visualized more concept art, specifically with character design done by @RealCaptainKurt 
+-team meeting scheduled for oct 7 afternoon
+
 September 24:
 -Group meeting at 6pm Thursday sept 24 via discord
 -discussed game engines, looks like UnReal is the favorite at the moment 
