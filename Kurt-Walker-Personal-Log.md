@@ -9,3 +9,9 @@ Created some mock-up screens for various UI elements and posted them to an issue
 
 September 24, 2020:
 Met to discuss UI designs. Updated screens and uploaded them to the design wiki.
+
+October 2, 2020:
+Started messing around using the Godot engine, using a navigation template as a base to build off of.
+
+October 11, 2020:
+Added my example game to a repository [found here](https://github.com/RealCaptainKurt/Test2DLabyrinthGame). I still don't know how to run it outside of the engine, however, and I may need to upload footage to show that it actually works.
