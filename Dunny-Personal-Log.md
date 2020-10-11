@@ -1,8 +1,11 @@
+**October 10th, 2020**
+
+Finished Research milestone, pushed final code to https://github.com/SCCapstone/m3-SamDunny
+
+
 **October 5th, 2020**
 
 Fixed GitHub merge issues in Research milestone, committed work thus far
-
-https://github.com/SCCapstone/m3-SamDunny
 
 
 **October 2nd, 2020**
