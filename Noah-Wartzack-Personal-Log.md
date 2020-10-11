@@ -22,3 +22,9 @@ October 4:
 -Discussed finalization of engine 
 -visualized more concept art, specifically with character design done by @RealCaptainKurt 
 -team meeting scheduled for oct 7 afternoon
+
+October 11:
+-met on Oct 7 to discuss finalizing a game engine. smfl, godot vs unreal
+-Created a 2D side-scrolling game in GoDot, includes collisions and gravity
+-Completed the research milestone 
+ 
