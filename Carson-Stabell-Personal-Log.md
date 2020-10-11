@@ -15,8 +15,12 @@
  Could potentially be better for an isometric style should we want to go that route
 
 **October 11th**
-*GoDot tutorial game is up on [https://github.com/SCCapstone/m3-cstabell](https://github.com/SCCapstone/m3-cstabell)
-*Readme contains thoughts on the platform, but summary:
-*-Seems very flexible and adaptable
-*-Built-in utilities will allow us to more easily create building blocks, allowing for greater polish
-*--As well as allow us to focus on Multiplayer, the lynch pin for the project in my eyes
+GoDot tutorial game is up on [https://github.com/SCCapstone/m3-cstabell](https://github.com/SCCapstone/m3-cstabell)
+
+Readme contains thoughts on the platform, but summary:
+
+-Seems very flexible and adaptable
+
+-Built-in utilities will allow us to more easily create building blocks, allowing for greater polish
+
+--As well as allow us to focus on Multiplayer, the lynch pin for the project in my eyes
