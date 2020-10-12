@@ -14,4 +14,7 @@ October 2, 2020:
 Started messing around using the Godot engine, using a navigation template as a base to build off of.
 
 October 11, 2020:
-Added my example game to a repository [found here](https://github.com/RealCaptainKurt/Test2DLabyrinthGame). I still don't know how to run it outside of the engine, however, and I may need to upload footage to show that it actually works.
+Added my example game to a repository [found here](https://github.com/RealCaptainKurt/Test2DLabyrinthGame). I still don't know how to run it outside of the engine, however, and I may need to upload footage to show that it actually works. 
+
+October 11, 2020:
+[Uploaded video footage of the content as a functional example.](https://youtu.be/sWXSS7Vzj4g)
