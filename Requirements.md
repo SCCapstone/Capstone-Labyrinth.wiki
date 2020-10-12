@@ -7,7 +7,7 @@
    1 User can choose map size (might be implemented later)  
   
 
-**2. User can join matches** (GAMEPLAY image) (https://github.com/SCCapstone/Capstone-Labyrinth/issues/13#issuecomment-698640542)
+**1. User can join matches** (GAMEPLAY image) (https://github.com/SCCapstone/Capstone-Labyrinth/issues/13#issuecomment-698640542)
 
       2.1 User can join wait room*
 
