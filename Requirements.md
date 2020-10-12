@@ -1,4 +1,4 @@
-**1. User can interface with the home page** (TITLE image) (https://github.com/SCCapstone/Capstone-Labyrinth/issues/13#issuecomment-698640542)  
+1. **User can interface with the home page** (TITLE image) (https://github.com/SCCapstone/Capstone-Labyrinth/issues/13#issuecomment-698640542)  
    1. User can choose settings (SETTINGS image)(https://github.com/SCCapstone/Capstone-Labyrinth/issues/13#issuecomment-698640542)  
       1. User can choose sound on/off  
       1. User can choose map theme (dark/light)  
@@ -7,7 +7,7 @@
    1. User can choose map size (might be implemented later)  
   
 
-1. User can join matches (GAMEPLAY image) (https://github.com/SCCapstone/Capstone-Labyrinth/issues/13#issuecomment-698640542)  
+1. **User can join matches** (GAMEPLAY image) (https://github.com/SCCapstone/Capstone-Labyrinth/issues/13#issuecomment-698640542)  
    1. User can join wait room  
       1. User can navigate wait room maze like regular game (practice)  
       1. User can pick up weapons and use them (non-damage)  
@@ -26,5 +26,5 @@
    1. User can navigate to center of map, 2v2 battle the final player  
       1. User can win/lose match (VICTORY/DEFEAT images) (https://github.com/SCCapstone/Capstone-Labyrinth/issues/13#issuecomment-698640542) 
  
-1. User can reload back to home page (TITLE image) (https://github.com/SCCapstone/Capstone-Labyrinth/issues/13#issuecomment-698640542)  
+1. **User can reload back to home page** (TITLE image) (https://github.com/SCCapstone/Capstone-Labyrinth/issues/13#issuecomment-698640542)  
    1. User can restart process from step 1.
