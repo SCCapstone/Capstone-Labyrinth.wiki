@@ -26,5 +26,5 @@ October 4:
 October 11:
 -met on Oct 7 to discuss finalizing a game engine. smfl, godot vs unreal
 -Created a 2D side-scrolling game in GoDot, includes collisions and gravity
--Completed the research milestone 
+-Completed the research milestone  (https://github.com/SCCapstone/m3-nwartzack)
  
