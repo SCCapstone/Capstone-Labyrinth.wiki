@@ -1,4 +1,4 @@
-1. **User can interface with the home page** (TITLE image) (https://github.com/SCCapstone/Capstone-Labyrinth/issues/13#issuecomment-698640542)  
+**1. User can interface with the home page** (TITLE image) (https://github.com/SCCapstone/Capstone-Labyrinth/issues/13#issuecomment-698640542)  
    1. User can choose settings (SETTINGS image)(https://github.com/SCCapstone/Capstone-Labyrinth/issues/13#issuecomment-698640542)  
       1. User can choose sound on/off  
       1. User can choose map theme (dark/light)  
