@@ -1,10 +1,10 @@
 **1. User can interface with the home page** (TITLE image) (https://github.com/SCCapstone/Capstone-Labyrinth/issues/13#issuecomment-698640542)  
-   1 User can choose settings (SETTINGS image)(https://github.com/SCCapstone/Capstone-Labyrinth/issues/13#issuecomment-698640542)  
-      1 User can choose sound on/off  
-      1 User can choose map theme (dark/light)  
-      1 User can choose blood on/off  
-   1 User can choose character theme  
-   1 User can choose map size (might be implemented later)  
+   1. User can choose settings (SETTINGS image)(https://github.com/SCCapstone/Capstone-Labyrinth/issues/13#issuecomment-698640542)  
+      1. User can choose sound on/off  
+      1. User can choose map theme (dark/light)  
+      1. User can choose blood on/off  
+   1. User can choose character theme  
+   1. User can choose map size (might be implemented later)  
   
 
 **1. User can join matches** (GAMEPLAY image) (https://github.com/SCCapstone/Capstone-Labyrinth/issues/13#issuecomment-698640542)
