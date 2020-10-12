@@ -7,17 +7,12 @@
    1. User can choose map size (might be implemented later)  
   
 
-**1. User can join matches** (GAMEPLAY image) (https://github.com/SCCapstone/Capstone-Labyrinth/issues/13#issuecomment-698640542)
-
-      2.1 User can join wait room*
-
-           2.1.1 User can navigate wait room maze like regular game (practice)
-
-           2.1.2 User can pick up weapons and use them (non-damage)
-
-           2.1.3 User can pick up armor and wear it (non-protective)
-
-      2.2 User can load into random start to maze
+**1. User can join matches** (GAMEPLAY image) (https://github.com/SCCapstone/Capstone-Labyrinth/issues/13#issuecomment-698640542)  
+   1. User can join wait room  
+      1. User can navigate wait room maze like regular game (practice)  
+      1. User can pick up weapons and use them (non-damage)  
+      1. User can pick up armor and wear it (non-protective)  
+   1. User can load into random start to maze
 
            2.2.1 User can see/use minimap to navigate
 
