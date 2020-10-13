@@ -20,9 +20,9 @@
    1. User can battle other players/NPCs  
       1. User can kill/be defeated by other players based on weapon/armor combo (DEFEAT image) [[https://github.com/SCCapstone/Capstone-Labyrinth/issues/13#issuecomment-698640542]]  
          1. Damage can be afflicted if attackers weapon can down defenders shield.  
-            1. Weapon will list damage stat: how much damage weapon does per hit. Higher damage means you can defeat someone faster
-            1. Weapon will have range stat: the effective distance the weapon can cause damage
-            1. Armor will list amount of damage it can take before depleting. After armor depletes, defender is unprotected and can die from 1 hit.
+            1. Weapon will list damage stat: how much damage weapon does per hit. Higher damage means you can defeat someone faster  
+            1. Weapon will have range stat: the effective distance the weapon can cause damage  
+            1. Armor will list amount of damage it can take before depleting. After armor depletes, defender is unprotected and can die from 1 hit.  
          1. User can pick up items killed players drop/ will drop items if they are killed  
          1. User can hear damage sounds from damaging/being-damaged-by attacks  
          1. User can hear jingle when picking up new items (item acquisition)  
