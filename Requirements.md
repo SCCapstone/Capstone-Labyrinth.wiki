@@ -33,6 +33,7 @@
       1. User can opt to watch rest of match if user is killed (SPECTATING image) [[https://github.com/SCCapstone/Capstone-Labyrinth/issues/13#issuecomment-698640542]]  
    1. User can navigate to center of map, 2v2 battle the final player  
       1. User can win/lose match (VICTORY/DEFEAT images) [[https://github.com/SCCapstone/Capstone-Labyrinth/issues/13#issuecomment-698640542]] 
+      1. User will hear win/lose jingle  
  
 1. **User can reload back to home page** (TITLE image) [[https://github.com/SCCapstone/Capstone-Labyrinth/issues/13#issuecomment-698640542]]  
    1. User can restart process from step 1.
