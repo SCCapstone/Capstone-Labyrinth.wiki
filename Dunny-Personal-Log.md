@@ -1,3 +1,12 @@
+**October 13th, 2020**
+
+Researched frameworks, game engines, and libraries
+
+Frameworks: SFML
+
+Game Engine:
+
+
 **October 10th, 2020**
 
 Finished Research milestone, pushed final code to https://github.com/SCCapstone/m3-SamDunny
