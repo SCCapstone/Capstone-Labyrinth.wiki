@@ -2,8 +2,7 @@
 
 Researched frameworks, game engines, and libraries
 
-Frameworks: SFML
-
+Frameworks: SFML  
 Game Engine:
 
 
