@@ -1,3 +1,7 @@
+**October 16th, 2020**  
+Designed UML diagram for desktop app  
+
+
 **October 13th, 2020**
 
 Researched frameworks, game engines, and libraries
