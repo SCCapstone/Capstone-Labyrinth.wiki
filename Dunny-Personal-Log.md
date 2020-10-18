@@ -8,7 +8,7 @@ Designed UML diagram for desktop app
 Researched frameworks, game engines, and libraries
 
 Frameworks: SFML  
-Game Engine:
+Game Engine: None
 
 
 **October 10th, 2020**
