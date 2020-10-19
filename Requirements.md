@@ -25,3 +25,6 @@
  
 1. **User can reload back to home page** (TITLE image) [[https://github.com/SCCapstone/Capstone-Labyrinth/issues/13#issuecomment-698640542]]  
    1. User can restart process from step 1.
+
+4. **Views** (TITLE image) [[https://github.com/SCCapstone/Capstone-Labyrinth/issues/13#issuecomment-698640542]]
+   1. User is met with first view of starting menu screen
