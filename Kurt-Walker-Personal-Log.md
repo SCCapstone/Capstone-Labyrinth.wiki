@@ -18,3 +18,16 @@ Added my example game to a repository [found here](https://github.com/RealCaptai
 
 October 11, 2020:
 [Uploaded video footage of the content as a functional example.](https://youtu.be/sWXSS7Vzj4g)
+
+October 14, 2020: 
+We, as a group, decided to use SFML as our game library. This means that I no longer have to work with Godot or their strange coding language.
+We also decided to overhaul our design for the game, making it a single player maze/puzzle/horror game. We decided to lean hard into different atmospheres, which will make the coding potion easier but the art design harder.
+
+October 18, 2020: 
+Downloaded SFML and started working in it. Visual Studio was not creating an executable file for the test project, not sure what to do about that.
+
+October 19, 2020: 
+Researched Visual Studio problem. Could not find an answer, considering switching to work on Ubuntu instead of VS.
+
+October 21, 2020: 
+As a group, we talked about the game moving forward. We discussed our time frames and general plan for the next few weeks, as well as the GitHub milestone due this Sunday.
