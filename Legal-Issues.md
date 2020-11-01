@@ -5,6 +5,8 @@ No, SMFL is legal for the publics use: "In short, SFML is free for any use (comm
 
 2. Are there any intellectual property constraints placed by your client? or by the owner of some dataset you need to use? List them.  
 
+The only intellectual property that may be utilized would be a pixelated user character, although unique sprite designs are underway as to eliminate the usage of outside intellectual property.
+
 3. Can your users use your app to break the law? post copyright works on your webapp? steal information? etc.  
 
 No, we are creating a unique gaming experience produced solely by the team members involved in this project.
