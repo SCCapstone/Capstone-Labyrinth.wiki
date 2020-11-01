@@ -33,5 +33,6 @@ October 18:
 -completed weekly milestone
 
 November 1:
+-no team meeting this week
 -completed Ethical, Legal, and Security Considerations with the help of Sam and Caila
  
