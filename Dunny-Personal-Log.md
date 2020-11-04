@@ -1,3 +1,8 @@
+**November 3rd, 2020**
+
+Worked on 'person' class, going to explore drawable class to render objects
+
+
 **October 16th, 2020**  
 
 Designed UML diagram for desktop app  
