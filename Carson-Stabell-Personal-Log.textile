@@ -20,6 +20,13 @@ Readme contains thoughts on the platform, but summary:
      -Seems very flexible and adaptable
      -Built-in utilities will allow us to more easily create building blocks, allowing for greater polish.  As well as allow us to focus on Multiplayer, the lynch pin for the project in my eyes
 
-**October 21**
+**October 21st**
 SFML is locked in as the library we will be developing with
 Currently working on setting up development environments and will begin using github to ensure everyone is up and running
+
+**October 28th**
+Continued work with SFML
+
+**November 4th**
+Continuing work with SFML
+Meeting about dividing different aspects of the game between everyone will be done on Nov 6th
