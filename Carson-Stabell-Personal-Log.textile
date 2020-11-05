@@ -28,5 +28,5 @@ Currently working on setting up development environments and will begin using gi
 Continued work with SFML
 
 **November 4th**
-Continuing work with SFML
+Continuing work with SFML, currently researching background maze structure
 Meeting about dividing different aspects of the game between everyone will be done on Nov 6th
