@@ -23,4 +23,7 @@ October 11th:
 - added some touches to the milestone
 
 
+November 6th:
+- met with game gang team to solidify plans going forward
+
 
