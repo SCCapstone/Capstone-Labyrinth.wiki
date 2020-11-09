@@ -1,61 +1,47 @@
 **November 8th, 2020**  
 Created Main.cpp, Person.h, and Animation.h to animate a RectangleShape object using sprite sheets
 
-**November 3rd, 2020**
-
+**November 3rd, 2020**  
 Worked on 'person' class, going to explore drawable class to render objects
 
 
 **October 16th, 2020**  
-
 Designed UML diagram for desktop app  
 
 
-**October 13th, 2020**
-
-Researched frameworks, game engines, and libraries
-
+**October 13th, 2020**  
+Researched frameworks, game engines, and libraries  
 Frameworks: SFML  
 Game Engine: None
 
-
-**October 10th, 2020**
-
+**October 10th, 2020**  
 Finished Research milestone, pushed final code to https://github.com/SCCapstone/m3-SamDunny
 
 
-**October 5th, 2020**
-
+**October 5th, 2020**  
 Fixed GitHub merge issues in Research milestone, committed work thus far
 
 
-**October 2nd, 2020**
-
+**October 2nd, 2020**  
 Created Requirements wiki, created PoC issues
 
 
-**September 30th, 2020**
-
+**September 30th, 2020**  
 Downloaded Unreal Engine, started working on Research milestone
 
 
-**September 24th, 2020**
-
+**September 24th, 2020**  
 Met with group to go over group designs
 
 
-**September 20th, 2020**
-
-Started working on designs for Design milestone
-
+**September 20th, 2020**  
+Started working on designs for Design milestone  
 Researched SFML library
 
 
-**September 16th, 2020**
-
+**September 16th, 2020**  
 Researched game engines, namely Unreal and Unity, as well as GameMaker
 
 
-**September 8th, 2020**
-
+**September 8th, 2020**  
 Created personal log, milestones, and wiki pages
