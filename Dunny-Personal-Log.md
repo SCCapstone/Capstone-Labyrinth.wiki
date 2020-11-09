@@ -1,3 +1,6 @@
+**November 8th, 2020**  
+Created Main.cpp, Person.h, and Animation.h to animate a RectangleShape object using sprite sheets
+
 **November 3rd, 2020**
 
 Worked on 'person' class, going to explore drawable class to render objects
