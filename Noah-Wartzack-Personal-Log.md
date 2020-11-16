@@ -35,4 +35,14 @@ October 18:
 November 1:
 -no team meeting this week
 -completed Ethical, Legal, and Security Considerations with the help of Sam and Caila
+
+November 9:
+-team meeting
+-discussed game layout
+-coding is now underway
+
+November 15:
+-sam has constructed a skeleton for the game, most things are planned and work is underway
+-diving specifically into the game sounds and incorporating them into the game
+
  
