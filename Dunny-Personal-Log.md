@@ -1,3 +1,7 @@
+**November 16th, 2020**  
+Created Collider.h, Wall.H, Individual.h, Enemy.h, and Game_Engine.h to provide base functionality, attack capability, chase capability,and enemy 'sense' capability
+
+
 **November 8th, 2020**  
 Created Main.cpp, Player.h, and Animation.h to animate a RectangleShape object using sprite sheets
 
