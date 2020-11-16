@@ -31,3 +31,6 @@ Researched Visual Studio problem. Could not find an answer, considering switchin
 
 October 21, 2020: 
 As a group, we talked about the game moving forward. We discussed our time frames and general plan for the next few weeks, as well as the GitHub milestone due this Sunday.
+
+November 16, 2020:
+Recently, I have not had much time to do any significant coding or research. I was evicted for a short time and had to deal with a short legal battle which ate up most of my life these past few weeks. Things are finally settling down and I am ready to get back to work on our project.
