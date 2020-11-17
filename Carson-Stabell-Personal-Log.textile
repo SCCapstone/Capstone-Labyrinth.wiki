@@ -35,4 +35,4 @@ Meeting about dividing different aspects of the game between everyone will be do
 Game layout seems to be pretty well setup
 We've all begun actual coding
 Basic stuff is setup
-Going to try and make the Home Screen
+Going to work on the Home Screen
