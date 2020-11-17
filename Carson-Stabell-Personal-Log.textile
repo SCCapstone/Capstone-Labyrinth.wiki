@@ -30,3 +30,9 @@ Continued work with SFML
 **November 4th**
 Continuing work with SFML, currently researching background maze structure
 Meeting about dividing different aspects of the game between everyone will be done on Nov 6th
+
+**November 17th**
+Game layout seems to be pretty well setup
+We've all begun actual coding
+Basic stuff is setup
+Going to try and make the Home Screen
