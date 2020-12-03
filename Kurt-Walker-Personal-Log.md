@@ -34,3 +34,6 @@ As a group, we talked about the game moving forward. We discussed our time frame
 
 November 16, 2020:
 Recently, I have not had much time to do any significant coding or research. I was evicted for a short time and had to deal with a short legal battle which ate up most of my life these past few weeks. Things are finally settling down and I am ready to get back to work on our project.
+
+December 3, 2020:
+After fruitlessly trying to get my code working on my laptop, I decided that making textures for the other members to implement would be better right now. Worked on the main menu and some sound updates.
