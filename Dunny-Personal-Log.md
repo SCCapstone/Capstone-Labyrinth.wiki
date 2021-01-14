@@ -1,3 +1,7 @@
+**January 14th, 2021**  
+Did more research into a Windows-based version for our game. Experimenting with Visual Studio. Found decent resource on static linking SFML libraries in order to create standalone executable ([here](https://www.sfml-dev.org/tutorials/2.5/start-vc.php))  
+
+
 **November 16th, 2020**  
 Created Collider.h, Wall.H, Individual.h, Enemy.h, and Game_Engine.h to provide base functionality, attack capability, chase capability,and enemy 'sense' capability
 
