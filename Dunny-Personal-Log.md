@@ -1,3 +1,6 @@
+**January 19th, 2021**  
+Created a pre-release test .exe file to determine if the static linking worked (appears successful). Creating branch and experimenting with git from Visual Studio  
+
 **January 14th, 2021**  
 Did more research into a Windows-based version for our game. Experimenting with Visual Studio. Found decent resource on static linking SFML libraries in order to create standalone executable ([here](https://www.sfml-dev.org/tutorials/2.5/start-vc.php))  
 
