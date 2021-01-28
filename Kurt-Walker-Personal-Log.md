@@ -37,3 +37,6 @@ Recently, I have not had much time to do any significant coding or research. I w
 
 December 3, 2020:
 After fruitlessly trying to get my code working on my laptop, I decided that making textures for the other members to implement would be better right now. Worked on the main menu and some sound updates.
+
+January 28, 2021:
+Started working more on textures. Tried clothing the sprite we had, scrapped that, and started working on editing a better sprite for the player character. Still a WIP.
