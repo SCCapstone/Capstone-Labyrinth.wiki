@@ -36,3 +36,11 @@ Game layout seems to be pretty well setup
 We've all begun actual coding
 Basic stuff is setup
 Going to work on the Home Screen
+
+**End of November + December**
+Completed home screen
+  Created a menu subsystem
+  Slight restructuring of initial game code to allow the menu to initialize main game loop
+
+**January**
+Research into platform options, currently looking at windows packaging
