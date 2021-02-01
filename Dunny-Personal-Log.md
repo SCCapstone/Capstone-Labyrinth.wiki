@@ -29,7 +29,7 @@ Frameworks: SFML
 Game Engine: None
 
 **October 10th, 2020**  
-Finished Research milestone, pushed final code to https://github.com/SCCapstone/m3-SamDunny
+Finished Research milestone, pushed final code to [here](https://github.com/SCCapstone/m3-SamDunny)
 
 
 **October 5th, 2020**  
