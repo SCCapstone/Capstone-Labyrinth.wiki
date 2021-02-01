@@ -1,3 +1,6 @@
+**February 1st, 2021**  
+Finally got a .exe file with the SFML library to run on another Windows machine (example in my own repo [here](https://github.com/SamDunny/Game/tree/v0.03)). Next step is to reorganize our code to a similiar format  
+
 **January 19th, 2021**  
 Created a pre-release test .exe file to determine if the static linking worked (appears successful). Creating branch and experimenting with git from Visual Studio  
 
