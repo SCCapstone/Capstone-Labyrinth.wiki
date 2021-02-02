@@ -48,3 +48,6 @@ November 15:
  January 16:
 -attempted to run practice executable, on both my mac and a virtual machine running ubuntu
 -team meeting discussed future template (map) of the labirynth
+
+February 2:
+-
