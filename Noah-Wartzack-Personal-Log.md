@@ -45,4 +45,5 @@ November 15:
 -sam has constructed a skeleton for the game, most things are planned and work is underway
 -diving specifically into the game sounds and incorporating them into the game
 
- 
+ January 16:
+-attempted to run practice executable, on both my mac and a virtual machine running ubuntu
