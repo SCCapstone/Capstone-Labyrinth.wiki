@@ -14,9 +14,7 @@ September 24th:
 - created and shared mock ups for what kind of viewpoint the game was to look like
 - created a google document for team to jot down fragmented ideas for what they want the game to look like and shared it with team
 
-
 October 5th:
-- N/A: missing in action due to cellular and wifi troubles.
 
 October 11th:
 - Updated personal wiki log 
@@ -25,5 +23,27 @@ October 11th:
 
 November 6th:
 - met with game gang team to solidify plans going forward
+
+
+October 21st
+meeting with group
+
+October 28th
+meeting with group
+
+November 4th
+meeting with group
+
+November 17th
+meeting with group
+
+Rest of semester summary:
+meetings with group regularly. Added sound to the code as well as played with the adding of different walls to the playing room. created a simple maze design by hand working with the wall structure already added to the game.
+
+January
+meetings with group regularly. sam was able to work out being able to open the game using an .exe file. the basic corners of the maze was divided out to who would theoretically design parts of their maze. i volunteered to design and build the physical maze wall placements of the game. 
+
+
+February 5th: 
 
 
