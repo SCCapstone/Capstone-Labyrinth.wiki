@@ -49,5 +49,6 @@ November 15:
 -attempted to run practice executable, on both my mac and a virtual machine running ubuntu
 -team meeting discussed future template (map) of the labirynth
 
-February 2:
--
+February 2-5:
+-team meeting, discusesd future milestones
+-kurt and i are tackling the sound implementation
