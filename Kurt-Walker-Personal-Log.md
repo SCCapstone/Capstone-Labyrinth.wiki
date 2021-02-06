@@ -43,3 +43,6 @@ Started working more on textures. Tried clothing the sprite we had, scrapped tha
 
 January 28, 2021:
 Finished work on the new sprite. Has a smoother running animation, and a carefully chosen color palette. Is not yet implemented into the game, talking to Sam about that.
+
+February 6, 2021:
+Finished work on floor/wall textures, gonna run them by the group before implementing in game. Still coming up with more textures in general to use
