@@ -46,3 +46,6 @@ January
 February 5th: 
 - 
 
+Febuary 12th:
+- short meeting with members of the group. 
+
