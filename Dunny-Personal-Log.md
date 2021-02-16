@@ -1,3 +1,6 @@
+**February 15th, 2021**  
+Did more research on statically linking images to a .exe file. Also started work on [#79](https://github.com/SCCapstone/Capstone-Labyrinth/issues/79)  
+
 **February 1st, 2021**  
 Finally got a .exe file with the SFML library to run on another Windows machine (example in my own repo [here](https://github.com/SamDunny/Game/tree/v0.03)). Next step is to reorganize our code to a similiar format  
 
