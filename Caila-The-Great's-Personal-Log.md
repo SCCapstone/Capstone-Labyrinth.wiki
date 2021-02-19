@@ -46,6 +46,13 @@ January
 February 5th: 
 - 
 
-Febuary 12th:
+February 12th:
 - short meeting with members of the group. 
+
+February 18th:
+- reset linux system on personal computer in order to begin testing new labyrinth maze placements
+
+February 19th:
+- meeting with members to talk about the completion of the demo game
+ 
 
