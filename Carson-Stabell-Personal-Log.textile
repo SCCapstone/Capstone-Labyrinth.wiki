@@ -44,3 +44,7 @@ Completed home screen
 
 **January**
 Research into platform options, currently looking at windows packaging
+
+**February**
+Creating final Menu designs
+Working on dynamic options
