@@ -1,3 +1,6 @@
+**March 4th, 2021**  
+Fixed health bar display on enemies, created [WallBuilder.h](https://github.com/SCCapstone/Capstone-Labyrinth/blob/dunny_branch/Game/inc/WallBuilder.h), [Wall_Corner.h](https://github.com/SCCapstone/Capstone-Labyrinth/blob/dunny_branch/Game/inc/Wall_Corner.h), [Wall_Strip.h](https://github.com/SCCapstone/Capstone-Labyrinth/blob/dunny_branch/Game/inc/Wall_Strip.h), and also declared 4 new Maze classes, work will begin on those shortly  
+
 **February 28th, 2021**  
 Finished health bar animation 2 days ago, created [Beta Release](https://github.com/SCCapstone/Capstone-Labyrinth/tree/v0.5)
 
