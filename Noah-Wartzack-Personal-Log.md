@@ -52,3 +52,10 @@ November 15:
 February 2-5:
 -team meeting, discusesd future milestones
 -kurt and i are tackling the sound implementation
+
+February 21-29:
+-experimented with implementation of sound
+
+March 4:
+-background music first
+-working on collision/attack noises next
