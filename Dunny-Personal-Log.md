@@ -1,3 +1,6 @@
+**March 10th, 2021**  
+Created the maze builder, fixed all spawning and wall glitch issues, added a background texture, designed my quadrant of the maze as well as the spawning chamber, created a [dependency graph](https://github.com/SCCapstone/Capstone-Labyrinth/issues/121) of the current project  
+
 **March 4th, 2021**  
 Fixed health bar display on enemies, created [WallBuilder.h](https://github.com/SCCapstone/Capstone-Labyrinth/blob/dunny_branch/Game/inc/WallBuilder.h), [Wall_Corner.h](https://github.com/SCCapstone/Capstone-Labyrinth/blob/dunny_branch/Game/inc/Wall_Corner.h), [Wall_Strip.h](https://github.com/SCCapstone/Capstone-Labyrinth/blob/dunny_branch/Game/inc/Wall_Strip.h), and also declared 4 new Maze classes, work will begin on those shortly  
 
