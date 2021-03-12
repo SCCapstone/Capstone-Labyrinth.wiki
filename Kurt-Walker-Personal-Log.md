@@ -46,3 +46,6 @@ Finished work on the new sprite. Has a smoother running animation, and a careful
 
 February 6, 2021:
 Finished work on floor/wall textures, gonna run them by the group before implementing in game. Still coming up with more textures in general to use
+
+March 12, 2021:
+Been busy with schoolwork. Designing idle and attacking animations for the player character, planning on adding a general floor and background texture as well.
