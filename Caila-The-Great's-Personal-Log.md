@@ -54,5 +54,11 @@ February 18th:
 
 February 19th:
 - meeting with members to talk about the completion of the demo game
+
+February 27th: 
+- did a lot of work with adding in a simple wall design
+
+Mar 12:
+- meeting with game gang to decide how to split up the tasks of making our separate quadrants 
  
 
