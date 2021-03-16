@@ -59,3 +59,7 @@ February 21-29:
 March 4:
 -background music first
 -working on collision/attack noises next
+
+March 13:
+-struggling to implement background music, i have run into small errors, hoping to clear this week
+-moving towards creating collision sounds using garageband.
