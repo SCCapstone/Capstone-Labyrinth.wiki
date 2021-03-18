@@ -49,3 +49,6 @@ Finished work on floor/wall textures, gonna run them by the group before impleme
 
 March 12, 2021:
 Been busy with schoolwork. Designing idle and attacking animations for the player character, planning on adding a general floor and background texture as well.
+
+March 18, 2021:
+The website I was using to create the attack animations decided to refresh today and deleted my work. Decided to work on smaller projects (floor textures, wall variation, idle animation) before restarting that project from scratch.
