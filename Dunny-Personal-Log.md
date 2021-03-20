@@ -1,3 +1,6 @@
+**March 20th, 2021**  
+Fixed bug with menu spacing and proportions, added instructions tab to menu. Cleaned up all menu-related code (Menu.h, OptionsMenu.h, MainMenu.h, InstructionsMenu.h). Starting work on cheat mode tomorrow (thinking about zoom-out mode to see more maze, as well as buff to player health and damage)  
+
 **March 10th, 2021**  
 Created the maze builder, fixed all spawning and wall glitch issues, added a background texture, designed my quadrant of the maze as well as the spawning chamber, created a [dependency graph](https://github.com/SCCapstone/Capstone-Labyrinth/issues/121) of the current project  
 
