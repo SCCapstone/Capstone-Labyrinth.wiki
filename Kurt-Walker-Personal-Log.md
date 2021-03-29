@@ -57,4 +57,4 @@ March 26, 2021:
 Had a group meeting, discussed future plans. Talked with Sam about implementing textures and helped me understand the code better so I can pitch in more.
 
 March 29, 2021: 
-Working on setting a new floor texture. Trying to set different backgrounds for each quadrant of the maze.
+Working on setting a new floor texture. Trying to set different backgrounds for each quadrant of the maze. I do not currently know how to build the project so I can't test manually, but I am making textures so as soon as I have the ability, I can put them in.
