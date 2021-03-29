@@ -52,3 +52,9 @@ Been busy with schoolwork. Designing idle and attacking animations for the playe
 
 March 18, 2021:
 The website I was using to create the attack animations decided to refresh today and deleted my work. Decided to work on smaller projects (floor textures, wall variation, idle animation) before restarting that project from scratch.
+
+March 26, 2021:
+Had a group meeting, discussed future plans. Talked with Sam about implementing textures and helped me understand the code better so I can pitch in more.
+
+March 29, 2021: 
+Working on setting a new floor texture. Trying to set different backgrounds for each quadrant of the maze.
