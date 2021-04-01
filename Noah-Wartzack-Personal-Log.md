@@ -63,3 +63,6 @@ March 4:
 March 13:
 -struggling to implement background music, i have run into small errors, hoping to clear this week
 -moving towards creating collision sounds using garageband.
+
+March 31:
+-debugging sound implementation
