@@ -51,4 +51,4 @@ Working on dynamic options
 
 **March**
 Final Menu Pass, Mouse integration added
-Working on a FileIO system
+Working on a FileIO system to store and read options files
