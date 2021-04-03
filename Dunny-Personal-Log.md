@@ -1,3 +1,6 @@
+**April 3rd, 2021**  
+Populated completed maze with the rest of the enemies, bosses and health items. Need to add filler walls to the edges of the maze to restrict enemy spawns (within the set bounds). Self assigned #145
+
 **March 20th, 2021**  
 Fixed bug with menu spacing and proportions, added instructions tab to menu. Cleaned up all menu-related code (Menu.h, OptionsMenu.h, MainMenu.h, InstructionsMenu.h). Starting work on cheat mode tomorrow (thinking about zoom-out mode to see more maze, as well as buff to player health and damage)  
 
