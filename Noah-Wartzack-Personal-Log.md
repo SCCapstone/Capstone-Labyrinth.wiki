@@ -66,3 +66,7 @@ March 13:
 
 March 31:
 -debugging sound implementation
+
+April 4:
+-sound file too large to push 
+-working on fixing sound to get ready for beta release, many errors
