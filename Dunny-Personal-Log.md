@@ -1,5 +1,5 @@
 **April 6th, 2021**  
-Released the Release Candidate 1 on APril 1st, started addressing issues that were raised. Described why [#151](https://github.com/SCCapstone/Capstone-Labyrinth/issues/151) is a wontfix, fixed [#152](https://github.com/SCCapstone/Capstone-Labyrinth/issues/152) and [#153](https://github.com/SCCapstone/Capstone-Labyrinth/issues/153)  
+Released the Release Candidate 1 on April 4th, started addressing issues that were raised. Described why [#151](https://github.com/SCCapstone/Capstone-Labyrinth/issues/151) is a wontfix, fixed [#152](https://github.com/SCCapstone/Capstone-Labyrinth/issues/152) and [#153](https://github.com/SCCapstone/Capstone-Labyrinth/issues/153)  
 
 **April 3rd, 2021**  
 Populated completed maze with the rest of the enemies, bosses and health items. Need to add filler walls to the edges of the maze to restrict enemy spawns (within the set bounds). Self assigned #145
