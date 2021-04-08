@@ -1,4 +1,4 @@
-**April 8th, 2021** 
+**April 8th, 2021**  
 Reviewed the [CLAX](https://github.com/SCCapstone/CLAX-Game) game, labelled all incoming issues up to 6:00pm. Referencing [dependency graph](https://github.com/SCCapstone/Capstone-Labyrinth/issues/121) here so I can close it to make more room for QA issues  
 
 **April 6th, 2021**  
