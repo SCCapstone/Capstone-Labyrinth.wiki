@@ -1,3 +1,6 @@
+**April 8th, 2021** 
+Reviewed the [CLAX](https://github.com/SCCapstone/CLAX-Game) game, labelled all incoming issues up to 6:00pm. Referencing [dependency graph](https://github.com/SCCapstone/Capstone-Labyrinth/issues/121) here so I can close it to make more room for QA issues  
+
 **April 6th, 2021**  
 Released the Release Candidate 1 on April 4th, started addressing issues that were raised. Described why [#151](https://github.com/SCCapstone/Capstone-Labyrinth/issues/151) is a wontfix, fixed [#152](https://github.com/SCCapstone/Capstone-Labyrinth/issues/152) and [#153](https://github.com/SCCapstone/Capstone-Labyrinth/issues/153)  
 
