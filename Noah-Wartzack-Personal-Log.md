@@ -69,4 +69,8 @@ March 31:
 
 April 4:
 -sound file too large to push 
--working on fixing sound to get ready for beta release, many errors
+-working on fixing sound to get ready for beta release, 'OpenAl32.dll' issue
+
+April 20:
+-SFML does not allow mp3 files due to licensing reasons, audio conversion
+-simply loading file in game breaks, without calling it
