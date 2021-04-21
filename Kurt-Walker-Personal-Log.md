@@ -58,3 +58,6 @@ Had a group meeting, discussed future plans. Talked with Sam about implementing 
 
 March 29, 2021: 
 Working on setting a new floor texture. Trying to set different backgrounds for each quadrant of the maze. I do not currently know how to build the project so I can't test manually, but I am making textures so as soon as I have the ability, I can put them in.
+
+April 21, 2021:
+After the attack animation deleted on me (again) a week ago, I finally used a different website to make the animation and this time it saved. The animation is in my branch, but not yet implemented.
