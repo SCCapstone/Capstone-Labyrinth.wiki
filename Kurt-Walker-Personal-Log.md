@@ -61,3 +61,9 @@ Working on setting a new floor texture. Trying to set different backgrounds for 
 
 April 21, 2021:
 After the attack animation deleted on me (again) a week ago, I finally used a different website to make the animation and this time it saved. The animation is in my branch, but not yet implemented.
+
+April 22, 2021:
+I merged all the animation onto a single png file to make reading it easier. Not quite fixed however.
+
+April 23, 2021:
+The file is read and implemented correctly, but the idle and attack animations are not reading as yet. Going to try to fix that today.
