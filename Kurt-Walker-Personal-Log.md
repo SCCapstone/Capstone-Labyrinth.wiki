@@ -67,3 +67,8 @@ I merged all the animation onto a single png file to make reading it easier. Not
 
 April 23, 2021:
 The file is read and implemented correctly, but the idle and attack animations are not reading as yet. Going to try to fix that today.
+
+April 23, 2021:
+FINALLY GOT THE ANIMATIONS TO WORK PROPERLY
+also added backgrounds to two more quadrants
+(i want to update the docks wall texture but i am out of energy for today)
