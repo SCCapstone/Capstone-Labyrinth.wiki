@@ -1,3 +1,6 @@
+**April 26th, 2021**  
+Built and released our team's 1.0 Release
+
 **April 8th, 2021**  
 Reviewed the [CLAX](https://github.com/SCCapstone/CLAX-Game) game, labelled all incoming issues up to issue #173. Referencing [dependency graph](https://github.com/SCCapstone/Capstone-Labyrinth/issues/121) here so I can close it to make more room for QA issues  
 
