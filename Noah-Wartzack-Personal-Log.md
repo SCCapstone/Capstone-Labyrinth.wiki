@@ -74,3 +74,10 @@ April 4:
 April 20:
 -SFML does not allow mp3 files due to licensing reasons, audio conversion
 -simply loading file in game breaks, without calling it
+-issue resolved, sound implementation can continue
+
+April 26:
+-put finishing touches on the game!
+-recorded my portion of the demo, i tackled the sound implementation, kurt dealt with animations, sam did the tech talk, carson designed the menu and caila edited our final demo video 
+
+-Thank you Dr.Vidal! looking forward to seeing you at graduation :)
