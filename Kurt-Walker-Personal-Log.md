@@ -72,3 +72,6 @@ April 23, 2021:
 FINALLY GOT THE ANIMATIONS TO WORK PROPERLY
 also added backgrounds to two more quadrants
 (i want to update the docks wall texture but i am out of energy for today)
+
+April 25, 2021: 
+I think we're done, all the animations and textures are in a spot that we feel happy with. The project may not be perfect, but it's in a good spot, and I'm proud of the work we got done.
